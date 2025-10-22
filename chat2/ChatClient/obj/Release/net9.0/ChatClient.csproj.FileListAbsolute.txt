@@ -1,0 +1,14 @@
+C:\Users\tubik\Desktop\chat2\ChatClient\bin\Release\net9.0\ChatClient.exe
+C:\Users\tubik\Desktop\chat2\ChatClient\bin\Release\net9.0\ChatClient.deps.json
+C:\Users\tubik\Desktop\chat2\ChatClient\bin\Release\net9.0\ChatClient.runtimeconfig.json
+C:\Users\tubik\Desktop\chat2\ChatClient\bin\Release\net9.0\ChatClient.dll
+C:\Users\tubik\Desktop\chat2\ChatClient\bin\Release\net9.0\ChatClient.pdb
+C:\Users\tubik\Desktop\chat2\ChatClient\obj\Release\net9.0\ChatClient.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tubik\Desktop\chat2\ChatClient\obj\Release\net9.0\ChatClient.AssemblyInfoInputs.cache
+C:\Users\tubik\Desktop\chat2\ChatClient\obj\Release\net9.0\ChatClient.AssemblyInfo.cs
+C:\Users\tubik\Desktop\chat2\ChatClient\obj\Release\net9.0\ChatClient.csproj.CoreCompileInputs.cache
+C:\Users\tubik\Desktop\chat2\ChatClient\obj\Release\net9.0\ChatClient.dll
+C:\Users\tubik\Desktop\chat2\ChatClient\obj\Release\net9.0\refint\ChatClient.dll
+C:\Users\tubik\Desktop\chat2\ChatClient\obj\Release\net9.0\ChatClient.pdb
+C:\Users\tubik\Desktop\chat2\ChatClient\obj\Release\net9.0\ChatClient.genruntimeconfig.cache
+C:\Users\tubik\Desktop\chat2\ChatClient\obj\Release\net9.0\ref\ChatClient.dll
